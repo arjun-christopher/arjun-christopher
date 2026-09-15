@@ -12,7 +12,11 @@
 
 ## About Me
 
-I am a passionate software engineer with a Bachelor's degree in Information Technology, driven by a strong interest in emerging technologies and innovative software solutions. I focus on building scalable applications, exploring artificial intelligence, and leveraging AI-powered tools for rapid development. While I am learning Unity game development at a tutorial level as a creative pursuit, my primary focus remains on software engineering, AI-driven systems, and modern technology solutions.
+I’m a Software Engineer and B.Tech graduate in Information Technology, currently working as a Specialist Programmer Trainee at Infosys.
+I’m interested in building practical, scalable software solutions and exploring how emerging technologies can be applied to solve real-world problems. My areas of interest include software engineering, Artificial Intelligence & Machine Learning, AI-powered development, and modern application development. I enjoy experimenting with AI-powered tools to accelerate development, improve productivity, and explore new ways of building software. I’m particularly interested in understanding not just how these technologies work, but how they can be effectively integrated into real-world applications.
+Beyond software engineering, I explore Unity game development as a creative pursuit, giving me an opportunity to experiment with interactive experiences and different approaches to problem-solving.
+As I begin my professional journey at Infosys, I’m focused on continuously learning, building meaningful projects, strengthening my engineering fundamentals, and growing into a well-rounded software professional.
+Always learning. Always building. Always curious about what’s next.
 
 ## Connect With Me
 
