@@ -12,15 +12,17 @@
 
 ## About Me
 
-I’m a Software Engineer and B.Tech graduate in Information Technology, currently working as a Specialist Programmer Trainee at Infosys.
+I’m a Software Engineer and B.Tech graduate in Information Technology, currently working as a **Specialist Programmer Trainee at Infosys**, where I work with **Agentic AI systems** and explore the development of intelligent, AI-driven solutions.
 
-I’m interested in building practical, scalable software solutions and exploring how emerging technologies can be applied to solve real-world problems. My areas of interest include software engineering, Artificial Intelligence & Machine Learning, AI-powered development, and modern application development. I enjoy experimenting with AI-powered tools to accelerate development, improve productivity, and explore new ways of building software. I’m particularly interested in understanding not just how these technologies work, but how they can be effectively integrated into real-world applications.
+I’m passionate about building practical, scalable software solutions and exploring how emerging technologies can be applied to solve real-world problems. My areas of interest include Software Engineering, Artificial Intelligence & Machine Learning, Agentic AI, AI-powered development, and modern application development.
 
-Beyond software engineering, I explore Unity game development as a creative pursuit, giving me an opportunity to experiment with interactive experiences and different approaches to problem-solving.
+I enjoy experimenting with AI-powered tools and technologies to accelerate development, enhance productivity, and explore innovative approaches to software engineering. I’m particularly interested in understanding how these technologies work and, more importantly, how they can be effectively integrated into reliable, scalable, real-world applications.
 
-As I begin my professional journey at Infosys, I’m focused on continuously learning, building meaningful projects, strengthening my engineering fundamentals, and growing into a well-rounded software professional.
+Beyond software engineering, I explore **Unity game development** as a creative pursuit, allowing me to experiment with interactive experiences and different approaches to problem-solving.
 
-Always learning. Always building. Always curious about what’s next.
+As I continue my professional journey, I’m focused on expanding my technical knowledge, strengthening my engineering fundamentals, building meaningful projects, and growing into a well-rounded software professional.
+
+**Always learning. Always building. Always curious about what’s next.**
 
 ## Connect With Me
 
